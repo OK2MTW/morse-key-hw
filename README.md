@@ -36,6 +36,10 @@ USB MIDI (since 0.4.0; 0.4.0 itself does not start, use 0.4.1). Planned: headpho
 Four files per release: for each chip (F411, F401) a `-full.bin` for the first installation over the factory DFU and a
 `.uf2` for updates. One firmware serves both a buzzer (B8) and a speaker (A8).
 
+## Enclosure (3D print)
+
+STL files for the enclosure and paddles: [`mechanics/`](mechanics/) (CC BY-NC 4.0, non-commercial).
+
 ## Documentation for developers
 
 | Document | Content |
@@ -60,6 +64,8 @@ tests with `python -m pip install ziglang`); whole release package: `firmware/pa
 
 - Firmware, tools and documentation: **MIT**, see [LICENSE](LICENSE).
 - Hardware (schematics, PCB when available): **CERN-OHL-P v2**, see [LICENSE-HW](LICENSE-HW).
+- 3D models of the enclosure and paddles ([`mechanics/`](mechanics/)) and the photos in [`docs/images/`](docs/images/):
+  **CC BY-NC 4.0** (free to use, modify and share, not for sale), see [mechanics/LICENSE](mechanics/LICENSE).
 
 Third-party components (downloaded at build time by `firmware/tools/get_deps.py`, pinned versions):
 
