@@ -6,14 +6,14 @@ Enclosure and paddles for the CW Key, designed in Onshape and printed on a hobby
 
 | File | Size (mm) | Part |
 |---|---|---|
-| `Part Studio 1 - Part 1.stl` | 115 × 41 × 25 | middle part with the paddles |
-| `Part Studio 1 - Part 3.stl` | 75 × 41 × 13 | enclosure shell (bottom or lid) |
-| `Part Studio 1 - Part 4.stl` | 75 × 41 × 12.5 | enclosure shell (bottom or lid) |
-| `Part Studio 1 - Part 5.stl` | 4 × 6 × 16.3 | button extension for the board's button |
+| `cwkey-1-body-paddles.stl` | 115 × 41 × 25 | main part with the paddles and the opening for the piezo buzzer |
+| `cwkey-2-bottom.stl` | 75 × 41 × 13 | bottom with a pocket for the Black Pill and a round pocket for a small speaker (Ø 30 mm, max. 6.5 mm high) |
+| `cwkey-3-lid.stl` | 75 × 41 × 12.5 | lid with an opening for the button extension and two holes for the BOOT and NRST buttons |
+| `cwkey-4-button-extension.stl` | 4 × 6 × 16.3 | button extension for the Black Pill's user button (A0) |
 
-The bottom holds the Black Pill, the middle part holds the speaker and the paddles, the lid has the speaker grille and
-the button extension. The paddle contacts (set screws in the side walls) and the centring spring are not in the model;
-see the [detail photo](../docs/images/paddle-contacts-photo.jpg).
+BOOT and NRST are pressed through the lid with a thin pin, max. Ø 1.5 mm and at least ~30 mm long (a sewing pin or a
+toothpick); it is not part of the set. The paddle contacts (set screws in the side walls) and the centring spring are
+not in the model either; see the [detail photo](../docs/images/paddle-contacts-photo.jpg).
 
 | | |
 |---|---|
